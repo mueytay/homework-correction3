@@ -45,7 +45,7 @@ public class Main {
         int totalShcoolboys = ludmilaPavlovna + annaSergeevna + ekaterinaAndreevna;
         int toalPapersheets = 480;
         int eachShoolboypaper = toalPapersheets / totalShcoolboys;
-        System.out.println("Каждому ученику достанется   " + eachShoolboypaper + "  листов бумаги");
+        System.out.println("Каждому ученику достанется  " + eachShoolboypaper + "  листов бумаги");
         System.out.println("            ");
         int quantityBottlespermim = 16 / 2;
         int guantityTwentymin = quantityBottlespermim * 20;
